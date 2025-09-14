@@ -1,0 +1,86 @@
+{
+  "antiRaid": {
+    "raidModeEnabled": {
+      "title": "Raid Mode Active.",
+      "description": "Raid-like spam detected from {user}. Executing raid response.",
+      "color": 15158332
+    },
+    "normalPunish": {
+      "title": "Spam Detected.",
+      "description": "{user} has triggered spam protection.",
+      "color": 15105570
+    },
+    "raidHandled": {
+      "title": "Raid Handled.",
+      "description": "{count} users have been removed automatically.",
+      "color": 3066993
+    },
+    "noRaiders": {
+      "title": "ℹNo Raiders Found.",
+      "description": "No active raiders were detected at this time.",
+      "color": 3447003
+    },
+    "raidError": {
+      "title": "Raid Handling Failed.",
+      "description": "An error occurred while handling the raid. Check logs for details.",
+      "color": 15548997
+    }
+  },
+  "interaction": {
+    "commandNotFound": {
+      "title": "Unknown Command",
+      "description": "This command does not exist or is unavailable.",
+      "color": 15548997
+    },
+    "commandError": {
+      "title": "Command Execution Error",
+      "description": "Something went wrong while executing this command. Please try again.",
+      "color": 15548997
+    }
+  },
+  "punish": {
+    "timeout": {
+      "title": "User Timed Out.",
+      "description": "{user} has been timed out for spamming.",
+      "color": 15105570
+    },
+    "kick": {
+      "title": "User Kicked.",
+      "description": "{user} has been kicked for repeated spam.",
+      "color": 15844367
+    },
+    "ban": {
+      "title": "User Banned.",
+      "description": "{user} has been banned for multiple spam offenses.",
+      "color": 15548997
+    }
+  },
+  "purge": {
+    "success": {
+      "title": "Messages Purged.",
+      "description": "{count} messages have been deleted successfully.",
+      "color": 3066993
+    }
+  },
+  "logs": {
+  "info": {
+    "title": "ℹ️ Info",
+    "color": 3447003
+  },
+  "warn": {
+    "title": "⚠️ Warning",
+    "color": 16776960
+  },
+  "error": {
+    "title": "❌ Error",
+    "color": 15548997
+  }
+},
+"listOffenses": {
+  "main": {
+    "title": "Active Offenses",
+    "color": 16753920
+  }
+}
+
+}
